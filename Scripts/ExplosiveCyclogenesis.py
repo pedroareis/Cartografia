@@ -19,7 +19,7 @@ while lat !=0:
         print('Com {:.2} B, o ciclone não é explosivo.\n   '.format(TNAc))
     elif TNAc >= 1. and TNAc < 1.3:
         print('Com uma queda de {:.1f} hPa em 24 horas, e {:.2f} B,\n o ciclone é explosivo FRACO.\n   '.format(slp1-slp2, TNAc))
-    elif TNAc >= 1.3 and TNAc < 1.8:
+    elif TNAc >= 1.3 and TNAc <= 1.8:
         print('Com uma queda de {:.1f} hPa em 24 horas, e {:.2f} B,\n o ciclone é explosivo MODERADO.\n   '.format(slp1-slp2, TNAc))
     elif TNAc > 1.8:
         print('Com uma queda de {:.1f} hPa em 24 horas, e {:.2f} B,\n o ciclone é explosivo FORTE.\n   '.format(slp1-slp2, TNAc))
