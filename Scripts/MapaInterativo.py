@@ -1,5 +1,5 @@
 import ipywidgets
-from IPython.core.display import display
+from IPython.display import display
 from ipywidgets import Layout
 import cartopy.crs as ccrs
 import cartopy.feature as cfeature
